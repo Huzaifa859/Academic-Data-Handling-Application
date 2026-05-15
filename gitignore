@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# Virtual environments
+venv/
+env/
+.env/
+ENV/
+
+# PyInstaller build output
+build/
+dist/
+*.spec.bak
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and local data
+*.log
+*.tmp
+
+# Database files (if any local SQLite fallback is ever added)
+*.db
+*.sqlite
+*.sqlite3
+
+# Compiled C extensions
+*.so
